@@ -1,0 +1,35 @@
+.wrapper{
+    display: flex;
+    text-align: center;
+}
+#circle{
+    height:100px;
+    width:100px;
+    border:20px solid green;
+    border-radius: 100px;
+    position: relative;
+}
+#circle::after{
+    content: " ";
+    position: absolute;
+    border-top: 100px solid transparent;
+      top: -35px;
+}
+.c1::after{
+    border-left:140px  solid white;
+    left:-50px;
+}
+.c2::after{
+    border-right:140px solid white;
+    right:-50px;
+}
+.c1::before{
+    content:" ";
+    height: 20px;
+    width: 276px;
+    background: green;
+    position: absolute;
+    left:-18px;
+    top:45px;
+    z-index: 1;
+}
